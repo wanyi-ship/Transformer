@@ -1,7 +1,3 @@
-基于你上传的三个文件内容，我为你编写了一份专业、完整的 README.md 文档：
-
----
-
 # 🤖 Transformer - Attention Is All You Need 论文复现
 
 
